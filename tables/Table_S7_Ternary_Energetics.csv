@@ -1,0 +1,6 @@
+State,dG_kcal_mol,Source
+MHC:Peptide,-7.2,Reported MM/GBSA (external Amber22)
+Binder:Peptide,-9.8,Reported MM/GBSA (external Amber22)
+Additive sum,-17.0,Computed: DG_PMHC + DG_BINDER
+Ternary complex,-22.1,Reported MM/GBSA (external Amber22)
+Deviation from additivity,-5.100000000000001,Computed: DG_ternary - (DG_PMHC + DG_BINDER)

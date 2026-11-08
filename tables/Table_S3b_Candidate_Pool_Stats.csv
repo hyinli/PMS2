@@ -1,0 +1,14 @@
+Metric,Value,Detail
+Candidate pool size (N generated),20001,
+N excluded by filters,7195,charge=348; hydropathy=438; low_complexity=6409
+N scored,12806,
+Random seed,42,
+Scoring function,weighted pairwise contact energy (electrostatic+Hbond+hydrophobic+mismatch),
+Top-ranked binder sequence,HYEWRTKRQ,
+Top-ranked binder score (kcal/mol),-45.891,
+Published binder (CDTQNRKSG) score,-41.307,
+Published binder rank in pool,20 / 12806,
+Pool score mean (kcal/mol),-16.679,
+Pool score std,8.487,
+Pool score 5th percentile,-30.819,
+Pool score 95th percentile,-2.838,

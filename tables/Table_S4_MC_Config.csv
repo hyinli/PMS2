@@ -1,0 +1,10 @@
+﻿Parameter,Value
+Contact potential,E_i(d) = E_pair_i*exp(-(d-4.5)^2/2) + 5.0*exp(-(d-3.0)/0.5) + 2.0*(d-d_min)^2 (MC restraint)
+Pair energies (kcal/mol),"[-1.308, -1.815, -1.2, -1.2, -1.2, -3.659, -3.659, -1.2, 0.0]"
+Temperature,300 K (kT = 0.593 kcal/mol)
+MC steps,20000
+N replicas,5
+Seeds,"[43, 44, 45, 46, 47]"
+Equilibrium RMSD mean±SD (A),0.313 ± 0.014
+Final binder-peptide energy mean±SD (kcal/mol),-10.912 ± 0.180
+Reported pMHC MM/GBSA (external input),-7.2

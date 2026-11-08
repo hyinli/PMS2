@@ -1,0 +1,20 @@
+[2026-11-08 16:29:32] Python 3.12.2 | Windows-11-10.0.26200-SP0
+[2026-11-08 16:29:32] numpy 2.2.2, pandas 2.2.3, matplotlib 3.10.7, scipy 1.15.1, seaborn 0.13.2, gseapy 1.1.10
+[2026-11-08 16:29:32] Global seed = 42; Epitope = CHSNQEDTG; Binder = CDTQNRKSG
+[2026-11-08 16:29:32] ===== RUN Step1_Signal_Extraction (PMS2_Step1_Signal_Extraction.py) =====
+[2026-11-08 16:29:32] OK  Step1_Signal_Extraction  (0.3 s)
+[2026-11-08 16:29:32] ===== RUN Step2_Enrichment (PMS2_Step2_Enrichment.py) =====
+[2026-11-08 16:29:44] OK  Step2_Enrichment  (11.8 s)
+[2026-11-08 16:29:44] ===== RUN Step3_Binder_Design (PMS2_Step3_Binder_Design.py) =====
+[2026-11-08 16:29:46] OK  Step3_Binder_Design  (2.3 s)
+[2026-11-08 16:29:46] ===== RUN Step4_Stability (PMS2_Step4_Stability_Test.py) =====
+[2026-11-08 16:29:50] OK  Step4_Stability  (3.7 s)
+[2026-11-08 16:29:50] ===== RUN Step5_Specificity (PMS2_Step5_Specificity.py) =====
+[2026-11-08 16:29:50] OK  Step5_Specificity  (0.6 s)
+[2026-11-08 16:29:50] ===== RUN Step6_Mutation_Robustness (PMS2_Step6_Mutation_Robustness.py) =====
+[2026-11-08 16:29:51] OK  Step6_Mutation_Robustness  (1.0 s)
+[2026-11-08 16:29:51] ===== RUN Step7_Ternary_Complex (PMS2_Step7_Ternary_Complex.py) =====
+[2026-11-08 16:29:52] OK  Step7_Ternary_Complex  (0.4 s)
+[2026-11-08 16:29:52] ===== RUN Figure2B_Radar (PMS2_Figure2B_Radar.py) =====
+[2026-11-08 16:29:52] OK  Figure2B_Radar  (0.3 s)
+[2026-11-08 16:29:52] ===== DONE =====

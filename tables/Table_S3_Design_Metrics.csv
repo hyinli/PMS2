@@ -1,0 +1,10 @@
+Position,Target_Residue,Binder_Residue,Aligned_Pair_Energy_kcal_mol
+1,C,C,-1.308
+2,H,D,-1.8148
+3,S,T,-1.2
+4,N,Q,-1.2
+5,Q,N,-1.2
+6,E,R,-3.6593
+7,D,K,-3.6593
+8,T,S,-1.2
+9,G,G,0.0

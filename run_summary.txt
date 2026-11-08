@@ -1,0 +1,42 @@
+PMS2 论文计算流程 — 真实运行汇总
+运行时间: 2026-11-08 16:29:52
+Python: 3.12.2; seed=42
+
+Step1_Signal_Extraction: OK
+Step2_Enrichment: OK
+Step3_Binder_Design: OK
+Step4_Stability: OK
+Step5_Specificity: OK
+Step6_Mutation_Robustness: OK
+Step7_Ternary_Complex: OK
+Figure2B_Radar: OK
+
+输出清单 (W/results, W/tables):
+  results\Figure1_Affinity_Distribution.png  (125.3 KB)
+  results\Figure2B_Radar_Real.png  (316.5 KB)
+  results\Figure2_Pathway_Enrichment.png  (475.4 KB)
+  results\Figure3_Interaction_Heatmap.png  (248.0 KB)
+  results\Figure3b_Candidate_Pool_Distribution.png  (129.6 KB)
+  results\Figure4_Stability_Relaxation.png  (1328.6 KB)
+  results\Figure5_Specificity_Landscape.png  (304.3 KB)
+  results\Figure6_Alanine_Scan.png  (147.2 KB)
+  results\Figure6b_Saturation_Heatmap.png  (125.3 KB)
+  results\Figure7_Ternary_Complex.png  (171.8 KB)
+  tables\Table_S1_PMS2_Signals.csv  (0.2 KB)
+  tables\Table_S1_Pool_Summary_Stats.csv  (0.2 KB)
+  tables\Table_S1_Radar_Values.csv  (0.1 KB)
+  tables\Table_S2_Enrichment_GO_Raw.csv  (157.3 KB)
+  tables\Table_S2_Enrichment_KEGG_Raw.csv  (15.5 KB)
+  tables\Table_S2_Gene_List.txt  (1.9 KB)
+  tables\Table_S3_Design_Metrics.csv  (0.2 KB)
+  tables\Table_S3_Pairwise_Energy_Matrix.csv  (0.4 KB)
+  tables\Table_S3b_Candidate_Pool_Stats.csv  (0.6 KB)
+  tables\Table_S3b_Top20_Binders.csv  (0.6 KB)
+  tables\Table_S4_MC_Config.csv  (0.5 KB)
+  tables\Table_S4_RMSD_Trajectory_Mean.csv  (1.9 KB)
+  tables\Table_S4_Replica_Summary.csv  (0.2 KB)
+  tables\Table_S5_OffTarget_Screen.csv  (19.0 KB)
+  tables\Table_S5_Top_OffTargets.csv  (1.0 KB)
+  tables\Table_S6_Alanine_Scan.csv  (0.3 KB)
+  tables\Table_S6_Saturation_Scan.csv  (3.9 KB)
+  tables\Table_S7_Ternary_Energetics.csv  (0.3 KB)

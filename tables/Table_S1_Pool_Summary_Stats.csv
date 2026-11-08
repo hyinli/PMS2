@@ -1,0 +1,10 @@
+Metric,Value
+Pool size (N),474
+PMS2 hits in pool,1
+Target sequence,CHSNQEDTG
+Target Affinity_Score,0.999451
+Rank in pool (by score),2
+Percentile in pool (%),99.578
+z-score vs pool,4.0685
+Pool mean score,0.880802
+Pool std of score,0.029163
