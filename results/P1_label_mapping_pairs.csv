@@ -1,0 +1,13 @@
+study,cell_type_label,cl_id
+A,T cell of anorectum,CL:0009051
+A,colon epithelial cell,CL:0011108
+A,myeloid cell,CL:0000763
+A,plasma cell,CL:0000786
+A,stromal cell of lamina propria of colon,CL:0009040
+B,endothelial cell,CL:0000115
+B,fibroblast,CL:0000057
+B,glial cell,CL:0000125
+B,lymphocyte,CL:0000542
+B,myofibroblast cell,CL:0000186
+B,pericyte,CL:0000669
+B,stromal cell,CL:0000499

@@ -1,0 +1,38 @@
+{
+  "DATA_STATUS": "REAL_DATA_EXACT_PERMUTATION",
+  "pre_registered": "PREREG_permutation.md",
+  "run_at": "2026-12-04 15:29:32",
+  "summary": {
+    "CELLxGENE_CD_vs_HC": {
+      "n_modules": 10,
+      "n_perm_sig": 5,
+      "n_mw_sig": 4,
+      "decision_agreement": 0.9,
+      "min_perm_p": 0.012987012987012988,
+      "max_abs_cliffs_delta": 0.8888888888888888,
+      "n_permutations": 924
+    },
+    "CELLxGENE_UC_vs_HC": {
+      "n_modules": 10,
+      "n_perm_sig": 1,
+      "n_mw_sig": 2,
+      "decision_agreement": 0.9,
+      "min_perm_p": 0.012987012987012988,
+      "max_abs_cliffs_delta": 0.8888888888888888,
+      "n_permutations": 924
+    },
+    "TAURUS_CD_vs_Healthy": {
+      "n_modules": 10,
+      "n_perm_sig": 0,
+      "n_mw_sig": 1,
+      "decision_agreement": 0.9,
+      "min_perm_p": 0.07017543859649122,
+      "max_abs_cliffs_delta": 0.8333333333333334,
+      "n_permutations": 969
+    }
+  },
+  "limitations": [
+    "minimum attainable two-sided p is 2/n_permutations; A cohort n_control=3",
+    "exact permutation tests donor labels only, not cell-level labels"
+  ]
+}

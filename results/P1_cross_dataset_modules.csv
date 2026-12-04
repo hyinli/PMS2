@@ -1,0 +1,11 @@
+module,A_effect_disease_minus_healthy,A_p,A_n_donors,B_effect_disease_minus_normal,B_p,B_n_donors,direction_flip,both_significant,both_significant_same_direction
+IFN_I,0.5,0.01737505199769193,"[16, 3]",0.21642103706505855,0.09307359307359307,"[6, 6]",False,False,False
+AntigenPresentation,0.4142857142857146,0.6336429308565531,"[16, 3]",0.270661709739084,0.06493506493506493,"[6, 6]",False,False,False
+Cytotoxicity,-0.5,0.45910452863452844,"[16, 3]",0.0,,"[6, 6]",True,False,False
+ILC1_Th1,0.2500000000000002,0.4234949398201491,"[16, 3]",0.6107209603214587,0.056204380768491,"[6, 6]",False,False,False
+ILC2,0.04166666666666652,0.8630756155105335,"[16, 3]",0.0,,"[6, 6]",True,False,False
+ILC3_Th17,0.43749999999999956,0.3021215396203132,"[16, 3]",0.0,0.40465676192728617,"[6, 6]",True,False,False
+Treg_suppression,0.0,0.8601383553489861,"[16, 3]",0.0,,"[6, 6]",False,False,False
+NK_receptors,0.0,0.2487269893530859,"[16, 3]",0.0,,"[6, 6]",False,False,False
+Tissue_residency,2.5,0.015485486576219136,"[16, 3]",0.0,1.0,"[6, 6]",True,False,False
+Proliferation,0.0,,"[16, 3]",0.0,,"[6, 6]",False,False,False

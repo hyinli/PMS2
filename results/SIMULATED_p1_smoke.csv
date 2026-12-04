@@ -1,0 +1,2 @@
+status,cell_p,donor_p,retained,lost,jaccard,flip_rate
+SIMULATED_NOT_REAL,0.00011329156099254838,0.8412698412698413,False,True,0.5,0.3333333333333333

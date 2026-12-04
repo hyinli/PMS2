@@ -1,0 +1,33 @@
+{
+  "DATA_STATUS": "REAL_DATA_PILOT",
+  "dataset": "Zenodo 14007626 ilc_final.h5ad",
+  "md5": "df390b48e8630129d233fa94d6c57ce7",
+  "pre_registered": "PREREG_real_pilot.md",
+  "implementation_note": "scoring corrected to per-cell mean of detected module genes; previous outputs kept as *_pre_fix",
+  "n_cells_total": 3680,
+  "genes_used": [
+    "ISG15",
+    "IFIT1",
+    "IFIT2",
+    "IFIT3",
+    "MX1",
+    "OAS1",
+    "OAS2",
+    "STAT1",
+    "IRF7",
+    "ISG20"
+  ],
+  "n_cells_CD_pre": 1101,
+  "n_cells_CD_post": 902,
+  "n_patients_paired": 15,
+  "cell_level_p": 3.0467586369875518e-05,
+  "donor_level_p": 0.12054443359375,
+  "cell_significant": true,
+  "donor_significant": false,
+  "significance_retained": false,
+  "donor_gate": "PASS",
+  "patient_delta_summary": {
+    "mean": -0.14698217250419235,
+    "median": -0.11340852130325807
+  }
+}

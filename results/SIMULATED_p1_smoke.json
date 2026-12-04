@@ -1,0 +1,43 @@
+{
+  "DATA_STATUS": "SIMULATED_NOT_REAL",
+  "purpose": "pipeline smoke test only",
+  "cell_level": {
+    "n": 2000,
+    "group1": "control",
+    "group2": "disease",
+    "median1": 0.49845663872792284,
+    "median2": 0.69457384319606,
+    "U": 450152.0,
+    "p": 0.00011329156099254838,
+    "method": "cell_level_mannwhitney"
+  },
+  "donor_level": {
+    "n_donors": 10,
+    "group1": "control",
+    "group2": "disease",
+    "median1": 0.5780322635973751,
+    "median2": 0.8721415791502394,
+    "U": 11.0,
+    "p": 0.8412698412698413,
+    "method": "donor_level_mannwhitney"
+  },
+  "significance_retention": {
+    "cell_significant": true,
+    "donor_significant": false,
+    "retained": false,
+    "lost": true
+  },
+  "label_mapping": {
+    "jaccard": 0.5,
+    "n_a": 8,
+    "n_b": 7,
+    "n_intersection": 5
+  },
+  "direction_flip": {
+    "n_shared": 3,
+    "n_flip": 1,
+    "flip_rate": 0.3333333333333333
+  },
+  "n_cells": 2000,
+  "n_donors": 10
+}

@@ -1,0 +1,119 @@
+{
+  "DATA_STATUS": "REAL_DATA_ANNOTATION_GRANULARITY",
+  "pre_registered": "PREREG_annotation_granularity.md",
+  "run_at": "2026-12-04 11:41:00",
+  "dataset": "CELLxGENE 9bfecd44-e6b5-4072-9b64-cb7f0a117f88",
+  "reference_granularity": "G0_unsplit",
+  "endpoints": {
+    "CD_vs_HC|G2_immune_binary": {
+      "immune": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.7,
+        "direction_agreement_rate": 0.8,
+        "n_donor_sig_stratum": 1,
+        "n_donor_sig_reference": 4
+      },
+      "non_immune": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.5,
+        "direction_agreement_rate": 0.9,
+        "n_donor_sig_stratum": 1,
+        "n_donor_sig_reference": 4
+      }
+    },
+    "CD_vs_HC|G5_original": {
+      "T cell of anorectum": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.5,
+        "direction_agreement_rate": 0.7,
+        "n_donor_sig_stratum": 1,
+        "n_donor_sig_reference": 4
+      },
+      "colon epithelial cell": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.6,
+        "direction_agreement_rate": 0.9,
+        "n_donor_sig_stratum": 4,
+        "n_donor_sig_reference": 4
+      },
+      "myeloid cell": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.8,
+        "direction_agreement_rate": 0.8,
+        "n_donor_sig_stratum": 2,
+        "n_donor_sig_reference": 4
+      },
+      "plasma cell": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.4,
+        "direction_agreement_rate": 0.9,
+        "n_donor_sig_stratum": 2,
+        "n_donor_sig_reference": 4
+      },
+      "stromal cell of lamina propria of colon": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.6,
+        "direction_agreement_rate": 0.4,
+        "n_donor_sig_stratum": 0,
+        "n_donor_sig_reference": 4
+      }
+    },
+    "UC_vs_HC|G2_immune_binary": {
+      "immune": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.5,
+        "direction_agreement_rate": 0.4,
+        "n_donor_sig_stratum": 3,
+        "n_donor_sig_reference": 2
+      },
+      "non_immune": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.6,
+        "direction_agreement_rate": 0.7,
+        "n_donor_sig_stratum": 2,
+        "n_donor_sig_reference": 2
+      }
+    },
+    "UC_vs_HC|G5_original": {
+      "T cell of anorectum": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.8,
+        "direction_agreement_rate": 0.5,
+        "n_donor_sig_stratum": 4,
+        "n_donor_sig_reference": 2
+      },
+      "colon epithelial cell": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.8,
+        "direction_agreement_rate": 0.7,
+        "n_donor_sig_stratum": 0,
+        "n_donor_sig_reference": 2
+      },
+      "myeloid cell": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.5,
+        "direction_agreement_rate": 0.9,
+        "n_donor_sig_stratum": 5,
+        "n_donor_sig_reference": 2
+      },
+      "plasma cell": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.7,
+        "direction_agreement_rate": 0.5,
+        "n_donor_sig_stratum": 1,
+        "n_donor_sig_reference": 2
+      },
+      "stromal cell of lamina propria of colon": {
+        "n_modules": 10,
+        "conclusion_agreement_rate": 0.6,
+        "direction_agreement_rate": 0.4,
+        "n_donor_sig_stratum": 2,
+        "n_donor_sig_reference": 2
+      }
+    }
+  },
+  "limitations": [
+    "all granularity levels derive from one annotation system; not cross-study label mapping",
+    "groups with <3 donors per disease were excluded by pre-registered stopping rule"
+  ]
+}

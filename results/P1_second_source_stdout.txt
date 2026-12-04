@@ -1,0 +1,29 @@
+{
+  "DATA_STATUS": "METADATA_ONLY_NO_FILES_DOWNLOADED",
+  "api": "https://api.cellxgene.cziscience.com/curation/v1/datasets",
+  "queried_at": "2026-12-04 10:52:02",
+  "api_response_sha256": "573cab0de3f6ff79cd743edee29c0b771fd87cb8f4869a80caceea664448f05f",
+  "n_datasets_total": 2302,
+  "filters": {
+    "max_h5ad_mb": 500,
+    "max_cells": 100000,
+    "min_donors": 3,
+    "min_cell_types": 5
+  },
+  "n_candidates": 409
+}
+7	256.9MB	23904 cells	101 donors	7 types	Extended - Neural cells	colon;ileum;intestin;gut;crohn;colitis;lymph
+7	373.2MB	52404 cells	223 donors	15 types	Extended - Myeloid_with_neutrophils	colon;ileum;intestin;gut;crohn;colitis;lymph
+7	375.9MB	50570 cells	223 donors	12 types	Extended - Myeloid cells	colon;ileum;intestin;gut;crohn;colitis;lymph
+7	497.9MB	54934 cells	12 donors	9 types	B cell compartment	colon;ileum;liver;immune;blood;spleen;lymph
+5	26.4MB	2199 cells	17 donors	11 types	Spatiotemporal analysis of human intestinal development at single-cell	colon;ileum;intestin;gut;immune
+5	264.1MB	75695 cells	40 donors	6 types	TI stromal	colon;ileum;intestin;crohn;immune
+4	52.1MB	4144 cells	17 donors	7 types	Spatiotemporal analysis of human intestinal development at single-cell	colon;ileum;intestin;gut
+4	183.7MB	46700 cells	18 donors	5 types	IBD and HC 10x Single-cell transcriptomics data	colon;ibd;crohn;colitis
+4	189.7MB	39433 cells	34 donors	7 types	colon stromal	colon;ileum;crohn;immune
+4	266.0MB	17622 cells	17 donors	10 types	Spatiotemporal analysis of human intestinal development at single-cell	colon;ileum;intestin;gut
+3	89.5MB	4475 cells	7 donors	7 types	Healthy - Large Intestine (second trimester)	colon;intestin;gut
+3	128.4MB	2685 cells	8 donors	7 types	Tabula Sapiens - Neural	colon;ileum;intestin
+3	154.0MB	20000 cells	63 donors	6 types	B Cell/Plasmablast Sub_clusters of COVID-19 Immune Altas: Integration 	immune;pbmc;blood
+3	160.5MB	36313 cells	18 donors	15 types	Normal immune cells landscape of infant KMT2Ar B-ALL	immune;blood;lymph
+3	279.1MB	41650 cells	5 donors	21 types	Colon	colon;immune;lymph

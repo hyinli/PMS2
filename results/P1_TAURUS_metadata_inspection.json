@@ -1,0 +1,208 @@
+{
+  "status": "REAL_DATA_INSPECTION",
+  "paired_sample_csv": {
+    "shape": [
+      110,
+      1
+    ],
+    "columns": [
+      "sample_id\tCategory"
+    ],
+    "head": [
+      {
+        "sample_id\tCategory": "CID003377-1\tCD_Non_Remission"
+      },
+      {
+        "sample_id\tCategory": "CID005757-1\tCD_Non_Remission"
+      },
+      {
+        "sample_id\tCategory": "CID005761-1\tCD_Non_Remission"
+      },
+      {
+        "sample_id\tCategory": "CID003675-1\tCD_Non_Remission"
+      },
+      {
+        "sample_id\tCategory": "CID003674-1\tCD_Non_Remission"
+      },
+      {
+        "sample_id\tCategory": "CID005758-1\tCD_Non_Remission"
+      },
+      {
+        "sample_id\tCategory": "CID003382-1\tCD_Non_Remission"
+      },
+      {
+        "sample_id\tCategory": "CID003381-1\tCD_Non_Remission"
+      }
+    ]
+  },
+  "h5ad": {
+    "h5ad_root_keys": [
+      "X",
+      "layers",
+      "obs",
+      "obsm",
+      "obsp",
+      "uns",
+      "var",
+      "varm",
+      "varp"
+    ],
+    "obs_columns": [
+      "Age",
+      "Batch",
+      "CellsLoaded",
+      "Disease",
+      "Disease_duration",
+      "Ethnicity",
+      "G2M_score",
+      "Gender",
+      "Ileum_vs_Colon",
+      "Inflammation",
+      "Inflammation_score",
+      "LibraryType",
+      "Match",
+      "Patient",
+      "Remission_status",
+      "S_score",
+      "Site",
+      "Treatment",
+      "_index",
+      "bucket",
+      "cellbarcode",
+      "diff",
+      "doublet_scores",
+      "final_analysis",
+      "major",
+      "minor",
+      "n_genes_by_counts",
+      "pct_counts_hb",
+      "pct_counts_ig",
+      "pct_counts_mt",
+      "pct_counts_rp",
+      "phase",
+      "predicted_doublets",
+      "sample_id",
+      "sub_bucket",
+      "total_counts",
+      "total_counts_hb",
+      "total_counts_ig",
+      "total_counts_mt",
+      "total_counts_rp"
+    ],
+    "n_cells": 3680,
+    "var_n_genes": 33075,
+    "obsm_keys": [
+      "X_harmony",
+      "X_pca",
+      "X_umap"
+    ],
+    "uns_keys": [
+      "final_analysis_colors",
+      "log1p",
+      "sample_id_colors"
+    ],
+    "candidate_metadata": {
+      "Disease": {
+        "n_unique": 3,
+        "examples": [
+          "UC",
+          "CD",
+          "Healthy"
+        ]
+      },
+      "Disease_duration": {
+        "n_unique": 30,
+        "examples": [
+          "29.0",
+          "146.0",
+          "287.0",
+          "98.0",
+          "228.0",
+          "24.0",
+          "20.0",
+          "156.0",
+          "33.0",
+          "12.0",
+          "60.0",
+          "86.0"
+        ]
+      },
+      "Match": {
+        "n_unique": 2,
+        "examples": [
+          "Yes",
+          "No"
+        ]
+      },
+      "Patient": {
+        "n_unique": 41,
+        "examples": [
+          "UC1",
+          "UC2",
+          "UC3",
+          "CD1",
+          "CD2",
+          "UC4",
+          "CD3",
+          "CD4",
+          "UC5",
+          "UC6",
+          "CD5",
+          "CD6"
+        ]
+      },
+      "Remission_status": {
+        "n_unique": 4,
+        "examples": [
+          "Non_Remission",
+          "Remission",
+          "None ",
+          "Not_avail"
+        ]
+      },
+      "Treatment": {
+        "n_unique": 3,
+        "examples": [
+          "Post",
+          "Pre",
+          "NA"
+        ]
+      },
+      "final_analysis": {
+        "n_unique": 1,
+        "examples": [
+          "ILC"
+        ]
+      },
+      "major": {
+        "n_unique": 1,
+        "examples": [
+          "Innate_lymphocytes"
+        ]
+      },
+      "minor": {
+        "n_unique": 1,
+        "examples": [
+          "Innate_lymphocytes"
+        ]
+      },
+      "sample_id": {
+        "n_unique": 216,
+        "examples": [
+          "CID003352-2",
+          "CID003353-1",
+          "CID003354-1",
+          "CID003355-1",
+          "CID003356-1",
+          "CID003357-1",
+          "CID003359-1",
+          "CID003360-1",
+          "CID003361-1",
+          "CID003362-1",
+          "CID003363-1",
+          "CID003364-1"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "DATA_STATUS": "REAL_DATA_LABEL_MAPPING",
+  "pre_registered": "PREREG_label_mapping.md",
+  "run_at": "2026-12-04 14:45:39",
+  "study_A": "CELLxGENE 9bfecd44-e6b5-4072-9b64-cb7f0a117f88 (IBD and HC 10x)",
+  "study_B": "CELLxGENE 6cf3634d-e911-44ad-bf52-c747a9af3c01 (colon stromal)",
+  "n_labels_A": 5,
+  "n_labels_B": 7,
+  "n_cl_ids_A": 5,
+  "n_cl_ids_B": 7,
+  "n_exact_id_matches": 0,
+  "exact_id_jaccard": 0.0,
+  "coverage_A_to_B": 0.0,
+  "coverage_B_to_A": 0.0,
+  "n_ambiguous_names": 0,
+  "ambiguous_names": [],
+  "n_synonymous_ids": 0,
+  "synonymous_ids": {},
+  "ancestor_level": {
+    "status": "OK",
+    "obo_url": "http://purl.obolibrary.org/obo/cl.obo",
+    "obo_source": "local_cache",
+    "n_A_labels_with_ancestor_in_B": 3,
+    "n_B_labels_with_ancestor_in_A": 0,
+    "A_ancestor_coverage": 0.6,
+    "B_ancestor_coverage": 0.0,
+    "n_shared_ancestors": 15
+  },
+  "limitations": [
+    "different cell-type composition (immune-dominant vs stromal-dominant); low overlap mixes composition and annotation effects",
+    "metadata-level audit only; no claim that same CL ID means the same cell state across studies"
+  ]
+}

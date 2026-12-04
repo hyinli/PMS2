@@ -1,0 +1,20 @@
+{
+  "status": "OK",
+  "source": "EBI OLS4 Cell Ontology API",
+  "ontology_loaded": "2026-12-03",
+  "api": "https://www.ebi.ac.uk/ols4/api/ontologies/cl",
+  "pre_registered_clarification": "PREREG_label_mapping_clarification.md",
+  "run_at": "2026-12-04 14:14:52",
+  "n_cl_ids_queried": 12,
+  "n_query_failures": 0,
+  "failed_ids": [],
+  "n_A_labels_with_ancestor_in_B": 3,
+  "n_B_labels_with_ancestor_in_A": 0,
+  "A_ancestor_coverage": 0.6,
+  "B_ancestor_coverage": 0.0,
+  "n_shared_ancestors_within_union": 2,
+  "shared_ancestor_iris": [
+    "http://purl.obolibrary.org/obo/CL_0000499",
+    "http://purl.obolibrary.org/obo/CL_0000542"
+  ]
+}

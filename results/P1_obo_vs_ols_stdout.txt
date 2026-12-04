@@ -1,0 +1,114 @@
+{
+  "DATA_STATUS": "CROSS_CHECK_OBO_VS_OLS",
+  "definition": "shared ancestors = (union of A ancestors) AND (union of B ancestors); closures include self",
+  "obo_sha256": "f6c5911182da822693ac55e5cc3ca240301ac93e9a0b2494e87909705c852941",
+  "local_obo": {
+    "A_to_B_coverage": 0.6,
+    "B_to_A_coverage": 0.0,
+    "n_shared_ancestors": 15,
+    "shared_ancestors": [
+      "BFO:0000040",
+      "CL:0000000",
+      "CL:0000219",
+      "CL:0000226",
+      "CL:0000255",
+      "CL:0000499",
+      "CL:0000542",
+      "CL:0000738",
+      "CL:0000842",
+      "CL:0000988",
+      "CL:0002242",
+      "CL:0002320",
+      "UBERON:0000061",
+      "UBERON:0000465",
+      "UBERON:0001062"
+    ]
+  },
+  "ols4": {
+    "A_to_B_coverage": 0.6,
+    "B_to_A_coverage": 0.0,
+    "n_shared_ancestors": 14,
+    "shared_ancestors": [
+      "BFO:0000040",
+      "CL:0000000",
+      "CL:0000219",
+      "CL:0000226",
+      "CL:0000255",
+      "CL:0000499",
+      "CL:0000738",
+      "CL:0000842",
+      "CL:0000988",
+      "CL:0002242",
+      "CL:0002320",
+      "UBERON:0000061",
+      "UBERON:0000465",
+      "UBERON:0001062"
+    ]
+  },
+  "per_id_ancestor_set_agreement": {
+    "CL:0000057": {
+      "n_obo": 9,
+      "n_ols": 8,
+      "jaccard": 0.8889
+    },
+    "CL:0000115": {
+      "n_obo": 7,
+      "n_ols": 6,
+      "jaccard": 0.8571
+    },
+    "CL:0000125": {
+      "n_obo": 9,
+      "n_ols": 8,
+      "jaccard": 0.8889
+    },
+    "CL:0000186": {
+      "n_obo": 9,
+      "n_ols": 8,
+      "jaccard": 0.8889
+    },
+    "CL:0000499": {
+      "n_obo": 8,
+      "n_ols": 7,
+      "jaccard": 0.875
+    },
+    "CL:0000542": {
+      "n_obo": 13,
+      "n_ols": 12,
+      "jaccard": 0.9231
+    },
+    "CL:0000669": {
+      "n_obo": 12,
+      "n_ols": 11,
+      "jaccard": 0.9167
+    },
+    "CL:0000763": {
+      "n_obo": 8,
+      "n_ols": 7,
+      "jaccard": 0.875
+    },
+    "CL:0000786": {
+      "n_obo": 16,
+      "n_ols": 15,
+      "jaccard": 0.9375
+    },
+    "CL:0009040": {
+      "n_obo": 10,
+      "n_ols": 9,
+      "jaccard": 0.9
+    },
+    "CL:0009051": {
+      "n_obo": 15,
+      "n_ols": 14,
+      "jaccard": 0.9333
+    },
+    "CL:0011108": {
+      "n_obo": 12,
+      "n_ols": 11,
+      "jaccard": 0.9167
+    }
+  },
+  "conclusion": {
+    "coverage_identical": true,
+    "shared_ancestor_count_identical": false
+  }
+}

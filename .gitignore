@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Local data and temporary outputs are not part of the code release.
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+*.partial
+*.tmp
+
+# Do not move large OBO cache into GitHub unless explicitly required.
+*.obo
